@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Degree-mod-4 freezing in IBM-type kicked Ising circuits"
+authors:
+  - family-names: Akbal
+    given-names: Batuhan
+date-released: 2026-12-13
+license: MIT

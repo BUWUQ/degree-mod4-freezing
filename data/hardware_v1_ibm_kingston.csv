@@ -1,0 +1,13 @@
+# ibm_kingston, job dcfgi2l97ukc738trli0, 2026-12-13, 12-qubit patch [3,2,4,16,1,5,23,0,6,22,24,7], theta=0.3, EstimatorV2 resilience_level=1, precision 0.02
+# mean <Z> over degree-2 and degree-3 qubits of the patch; prediction = exact noiseless state-vector
+circuit,steps,deg2_hardware,deg2_prediction,deg3_hardware,deg3_prediction
+A,0,0.997,1.000,1.004,1.000
+B,0,0.998,1.000,1.005,1.000
+A,2,0.975,0.992,0.891,0.913
+B,2,0.832,0.833,0.889,0.913
+A,4,0.944,0.978,0.953,0.984
+B,4,0.486,0.446,0.953,0.984
+A,6,0.909,0.960,0.904,0.934
+B,6,0.138,0.063,0.886,0.929
+A,8,0.856,0.942,0.897,0.959
+B,8,-0.073,-0.133,0.899,0.948

@@ -1,6 +1,6 @@
 # Degree-mod-4 freezing in IBM-type kicked Ising circuits
 
-**Author:** Batuhan Akbal (Istanbul) · **Date:** 13 December 2026 · **License:** MIT
+**Author:** Batuhan A (Istanbul) · **Date:** 13 December 2026 · **License:** MIT
 
 A simple rule predicts when the kicked Ising circuit of IBM's 2023 "utility" experiment
 (Kim et al., *Nature* **618**, 500 (2023)) stays *frozen* or *melts* at small transverse field.
